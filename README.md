@@ -4,6 +4,12 @@ Bug testing just to make sure everything still works
 Possible bugs?  
 People only begin shopping about 2/3 through the simulation (Due to seat server processing time, I detailed it in a message to you on Canvas)
 
+# Changelog 0.10
+- Erik
+Added in volunteering logic
+Added in logic to calculate the ending cost and total money made in experiments
+Added in experiments for no volunteers, half volunteers, and all volunteers
+
 # Changelog 0.9 - Eddie
 - Fully connected each seating area to the activities nearby their general area
 - Updated state assignments and processing times of gates and seating servers)  
