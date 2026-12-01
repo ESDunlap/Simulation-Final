@@ -4,6 +4,10 @@ Bug testing just to make sure everything still works
 Possible bugs?  
 People only begin shopping about 2/3 through the simulation (Due to seat server processing time, I detailed it in a message to you on Canvas)
 
+# Change Log 0.11 - Eddie  
+Fans can now get up throughout the game, not just half-time  
+  Low likelyhood before and after halftime, high likelyhood during halftime  
+
 # Changelog 0.10
 - Erik
 Added in volunteering logic
